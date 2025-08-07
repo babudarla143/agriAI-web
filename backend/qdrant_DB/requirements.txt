@@ -1,0 +1,10 @@
+pandas
+tqdm
+uuid
+torch
+qdrant-client
+sentence-transformers
+langchain
+transformers
+accelerate
+bitsandbytes

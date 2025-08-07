@@ -1,0 +1,45 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# ---- Environment ----
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- FastAPI / Uvicorn logs ----
+*.log
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Build / Packaging ----
+build/
+dist/
+*.egg-info/
+
+# ---- Local Models ----
+models/
+
+# ---- Cache ----
+.cache/
+*.pytest_cache/
+.mypy_cache/
+.pytest_cache/
+
+# ---- Other ----
+.env
+.env.*
