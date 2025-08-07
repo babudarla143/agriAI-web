@@ -1,0 +1,50 @@
+# ===== BACKEND =====
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.log
+
+# Envs
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+models--deepseek-ai--deepseek-llm-7b-chat/
+
+# Model folders
+backend/models--*/
+
+# Qdrant or DB stuff
+backend/qdrant_DB/
+*.db
+*.sqlite3
+
+# ===== FRONTEND =====
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React build
+build/
+dist/
+
+# Optional system files
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.vscode/
+.idea/
+
+# OS junk
+*.swp
+*~
